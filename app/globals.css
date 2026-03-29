@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #FAF6F1;
+  --foreground: #2E1F14;
 }
 
 @theme inline {
@@ -10,17 +10,33 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
-}
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  /* Palette beige/brun chaleureux */
+  --color-bg: #FAF6F1;
+  --color-surface: #F0E8DD;
+  --color-surface-2: #E8DDD1;
+  --color-border: #DDD0C0;
+  --color-text: #2E1F14;
+  --color-muted: #8C7660;
+  --color-accent: #B87333;
+  --color-accent-hover: #A0621E;
+  --color-accent-light: #F5E6D3;
+
+  /* Statuts */
+  --color-status-nouveau: #5A7EAA;
+  --color-status-contacte: #8A6AAA;
+  --color-status-qualifie: #C4813A;
+  --color-status-proposition: #A07840;
+  --color-status-gagne: #5A7A4A;
+  --color-status-perdu: #A04040;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
 }
